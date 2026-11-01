@@ -3,7 +3,8 @@
 <p align="center">
   <img src="https://github.com/ozxmn/previews/blob/main/reco.gif" alt="Demo" width="100%">
 </p>
-A desktop application useful for teachers and examiners to recognize the voices of students during both the lessons and exams. Useful to analyze student answers on the lessons and prevent cheating on exams.
+A desktop application useful for teachers and examiners to recognize the voices of students during both the lessons and exams. It records labelled voice samples, extracts MFCC features and trains an SVM to tell speakers apart.
+
 ---
 
 ## Features
@@ -17,7 +18,7 @@ A desktop application useful for teachers and examiners to recognize the voices 
 
 ## Project structure
 ```text
-voice_recognition/
+voiceX/
 ├── main.py              # Entry point
 ├── gui.py               # Application GUI
 ├── audio/
@@ -39,9 +40,8 @@ voice_recognition/
 
 1. Download
 ```text
-git clone https://github.com/ozxmn/voice_reco.git
-
-cd voice_recognition
+git clone https://github.com/ozxmn/voiceX.git
+cd voiceX
 ```
 
 2. Install dependencies
